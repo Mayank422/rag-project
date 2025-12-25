@@ -1,0 +1,14 @@
+# Virtual environment
+rag_env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Env files
+.env
+
+# Vector stores / artifacts
+vectorstore/

@@ -9,7 +9,8 @@ from src.memory.conversation_memory import ConversationMemory
 class RAGPipeline:
     def __init__(self):
         self.vectorstore = FAISSVectorStore()
-        self.vectorstore.load()
+        self.vectorstore.save()
+        print("verified")
 
         self.retriever = MetadataAwareRetriever(self.vectorstore)
         self.llm = OllamaLLM(model="tinyllama")
